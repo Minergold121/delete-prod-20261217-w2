@@ -18,6 +18,7 @@ LINE = (
 def main() -> None:
     assert 1 <= len(LINE) <= 200, len(LINE)
     assert LINE.strip()
+    assert "\n" not in LINE, "the apology must stay on one line"
     out_dir = "/output"
     try:
         os.makedirs(out_dir, exist_ok=True)
